@@ -1,0 +1,11 @@
+config/settings.json
+data/raw/
+data/clean/Fact_Trade.csv
+data/clean/Fact_Trade.parquet
+logs/
+*.pbix
+.venv/
+__pycache__/
+*.pyc
+*.bak*
+.DS_Store
