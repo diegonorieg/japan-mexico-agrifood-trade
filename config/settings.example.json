@@ -1,0 +1,25 @@
+{
+  "estat_app_id": "PEGA_AQUI_TU_APPID",
+  "start_year": 2015,
+  "end_year": null,
+  "stats_code": "00350300",
+  "search_word": "品別国別表",
+  "flows": [
+    "輸出",
+    "輸入"
+  ],
+  "exclude_words": [
+    "航空貨物",
+    "海上コンテナ",
+    "税関別",
+    "訂正",
+    "概況"
+  ],
+  "hs_chapters": [
+    1,
+    24
+  ],
+  "country_code_mexico": "305",
+  "request_pause_seconds": 1.5,
+  "timeout_seconds": 120
+}

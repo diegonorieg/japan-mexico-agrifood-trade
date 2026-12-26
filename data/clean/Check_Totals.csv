@@ -1,0 +1,49 @@
+﻿Flow,Year,Value_Year_File,Sum_Months,Difference,Check
+EXP,2015,652967736.0,652967736,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+EXP,2016,661751246.0,661751246,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+EXP,2017,706247222.0,706247222,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+EXP,2018,804873422.0,804873422,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+EXP,2019,816230490.0,816230490,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+EXP,2020,851789357.0,851789357,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+EXP,2021,1057475728.0,1057475728,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+EXP,2022,1212447912.0,1212447912,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+EXP,2023,1207953071.0,1207953071,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+EXP,2024,1261641132.0,1261641132,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+EXP,2025,1448166955.0,1448166955,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+EXP,2026,1446705029.0,1446705029,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+IMP,2015,7897538598.0,7897538598,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+IMP,2016,7119489569.0,7119489569,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+IMP,2017,7836980491.0,7836980491,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+IMP,2018,8070069800.0,8070069800,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+IMP,2019,8000041776.0,8000041776,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+IMP,2020,7452254239.0,7452254239,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+IMP,2021,8341007189.0,8341007189,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+IMP,2022,10861740717.0,10861740717,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+IMP,2023,10660917464.0,10660917464,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+IMP,2024,11154719737.0,11154719737,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+IMP,2025,11499359102.0,11499359102,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+IMP,2026,11080786592.0,11080786592,0.0,"Monthly sum = annual total (JPY thousands, all countries)"
+EXP,2015,,817293,,Mexico total (JPY thousands) - compare with MAFF
+EXP,2016,,1202683,,Mexico total (JPY thousands) - compare with MAFF
+EXP,2017,,970155,,Mexico total (JPY thousands) - compare with MAFF
+EXP,2018,,1299755,,Mexico total (JPY thousands) - compare with MAFF
+EXP,2019,,1292386,,Mexico total (JPY thousands) - compare with MAFF
+EXP,2020,,929855,,Mexico total (JPY thousands) - compare with MAFF
+EXP,2021,,1264702,,Mexico total (JPY thousands) - compare with MAFF
+EXP,2022,,1567697,,Mexico total (JPY thousands) - compare with MAFF
+EXP,2023,,2498145,,Mexico total (JPY thousands) - compare with MAFF
+EXP,2024,,6024713,,Mexico total (JPY thousands) - compare with MAFF
+EXP,2025,,6899865,,Mexico total (JPY thousands) - compare with MAFF
+EXP,2026,,4101290,,Mexico total (JPY thousands) - compare with MAFF
+IMP,2015,,116295540,,Mexico total (JPY thousands) - compare with MAFF
+IMP,2016,,115087133,,Mexico total (JPY thousands) - compare with MAFF
+IMP,2017,,122558666,,Mexico total (JPY thousands) - compare with MAFF
+IMP,2018,,131911144,,Mexico total (JPY thousands) - compare with MAFF
+IMP,2019,,142828549,,Mexico total (JPY thousands) - compare with MAFF
+IMP,2020,,137128325,,Mexico total (JPY thousands) - compare with MAFF
+IMP,2021,,150067065,,Mexico total (JPY thousands) - compare with MAFF
+IMP,2022,,177454671,,Mexico total (JPY thousands) - compare with MAFF
+IMP,2023,,181282152,,Mexico total (JPY thousands) - compare with MAFF
+IMP,2024,,181514013,,Mexico total (JPY thousands) - compare with MAFF
+IMP,2025,,157057595,,Mexico total (JPY thousands) - compare with MAFF
+IMP,2026,,162951510,,Mexico total (JPY thousands) - compare with MAFF

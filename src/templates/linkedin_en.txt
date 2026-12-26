@@ -1,0 +1,16 @@
+🇲🇽🇯🇵 {{HEADLINE}}
+
+Mexico–Japan agrifood trade, {{PERIOD_YTD}}:
+
+▪ {{B1}}
+▪ {{B2}}
+▪ {{B3}}
+▪ {{B4}}
+
+{{LI_HOOK}}
+
+Full note (charts + table): {{LINK}}
+
+Source: Japan Customs (e-Stat), HS 01–24. Preliminary figures for the latest months.
+
+#Mexico #Japan #Agrifood #Trade #Exports #Agribusiness

@@ -1,0 +1,223 @@
+﻿Country_Code,Country_EN,Area_EN,Country_ES,Area_ES,Is_Mexico
+103,Republic of Korea,Asia,Corea del Sur,Asia,No
+105,People's Republic of China,Asia,China,Asia,No
+106,Taiwan,Asia,Taiwán,Asia,No
+107,Mongolia,Asia,Mongolia,Asia,No
+108,Hong Kong,Asia,Hong Kong,Asia,No
+110,Viet Nam,Asia,Vietnam,Asia,No
+111,Thailand,Asia,Tailandia,Asia,No
+112,Singapore,Asia,Singapur,Asia,No
+113,Malaysia,Asia,Malasia,Asia,No
+116,Brunei,Asia,Brunei,Asia,No
+117,Philippines,Asia,Filipinas,Asia,No
+118,Indonesia,Asia,Indonesia,Asia,No
+120,Cambodia,Asia,Cambodia,Asia,No
+121,Laos,Asia,Laos,Asia,No
+122,Myanmar,Asia,Myanmar,Asia,No
+123,India,Asia,India,Asia,No
+124,Pakistan,Asia,Pakistan,Asia,No
+125,Sri Lanka,Asia,Sri Lanka,Asia,No
+126,Maldives,Asia,Maldives,Asia,No
+127,Bangladesh,Asia,Bangladesh,Asia,No
+128,Timor-Leste,Asia,Timor-Leste,Asia,No
+129,Macao,Asia,Macao,Asia,No
+130,Afghanistan,Asia,Afghanistan,Asia,No
+131,Nepal,Asia,Nepal,Asia,No
+132,Bhutan,Asia,Bhutan,Asia,No
+133,Iran,Middle East,Iran,Medio Oriente,No
+134,Iraq,Middle East,Iraq,Medio Oriente,No
+135,Bahrain,Middle East,Bahrain,Medio Oriente,No
+137,Saudi Arabia,Middle East,Saudi Arabia,Medio Oriente,No
+138,Kuwait,Middle East,Kuwait,Medio Oriente,No
+140,Qatar,Middle East,Qatar,Medio Oriente,No
+141,Oman,Middle East,Oman,Medio Oriente,No
+143,Israel,Middle East,Israel,Medio Oriente,No
+144,Jordan,Middle East,Jordan,Medio Oriente,No
+145,Syria,Middle East,Syria,Medio Oriente,No
+146,Lebanon,Middle East,Lebanon,Medio Oriente,No
+147,United Arab Emirates,Middle East,Emiratos Árabes Unidos,Medio Oriente,No
+149,Yemen,Middle East,Yemen,Medio Oriente,No
+150,Azerbaijan,"Central and East Europe, Russia etc.",Azerbaijan,"Europa Central y del Este, Rusia",No
+151,Armenia,"Central and East Europe, Russia etc.",Armenia,"Europa Central y del Este, Rusia",No
+152,Uzbekistan,"Central and East Europe, Russia etc.",Uzbekistan,"Europa Central y del Este, Rusia",No
+153,Kazakhstan,"Central and East Europe, Russia etc.",Kazakhstan,"Europa Central y del Este, Rusia",No
+154,Kyrgyz,"Central and East Europe, Russia etc.",Kyrgyz,"Europa Central y del Este, Rusia",No
+155,Tajikistan,"Central and East Europe, Russia etc.",Tajikistan,"Europa Central y del Este, Rusia",No
+156,Turkmenistan,"Central and East Europe, Russia etc.",Turkmenistan,"Europa Central y del Este, Rusia",No
+157,Georgia,"Central and East Europe, Russia etc.",Georgia,"Europa Central y del Este, Rusia",No
+158,The West Bank and Gaza Strip,Middle East,The West Bank and Gaza Strip,Medio Oriente,No
+201,Iceland,Western Europe,Iceland,Europa Occidental,No
+202,Norway,Western Europe,Noruega,Europa Occidental,No
+203,Sweden,Western Europe,Sweden,Europa Occidental,No
+204,Denmark,Western Europe,Dinamarca,Europa Occidental,No
+205,United Kingdom,Western Europe,Reino Unido,Europa Occidental,No
+206,Ireland,Western Europe,Ireland,Europa Occidental,No
+207,Netherlands,Western Europe,Países Bajos,Europa Occidental,No
+208,Belgium,Western Europe,Bélgica,Europa Occidental,No
+209,Luxembourg,Western Europe,Luxembourg,Europa Occidental,No
+210,France,Western Europe,Francia,Europa Occidental,No
+211,Monaco,Western Europe,Monaco,Europa Occidental,No
+212,Andorra,Western Europe,Andorra,Europa Occidental,No
+213,Germany,Western Europe,Alemania,Europa Occidental,No
+215,Switzerland,Western Europe,Suiza,Europa Occidental,No
+217,Portugal,Western Europe,Portugal,Europa Occidental,No
+218,Spain,Western Europe,España,Europa Occidental,No
+220,Italy,Western Europe,Italia,Europa Occidental,No
+221,Malta,Western Europe,Malta,Europa Occidental,No
+222,Finland,Western Europe,Finland,Europa Occidental,No
+223,Poland,"Central and East Europe, Russia etc.",Polonia,"Europa Central y del Este, Rusia",No
+224,Russia,"Central and East Europe, Russia etc.",Rusia,"Europa Central y del Este, Rusia",No
+225,Austria,Western Europe,Austria,Europa Occidental,No
+227,Hungary,"Central and East Europe, Russia etc.",Hungary,"Europa Central y del Este, Rusia",No
+228,Serbia,Western Europe,Serbia,Europa Occidental,No
+229,Albania,"Central and East Europe, Russia etc.",Albania,"Europa Central y del Este, Rusia",No
+230,Greece,Western Europe,Greece,Europa Occidental,No
+231,Romania,"Central and East Europe, Russia etc.",Romania,"Europa Central y del Este, Rusia",No
+232,Bulgaria,"Central and East Europe, Russia etc.",Bulgaria,"Europa Central y del Este, Rusia",No
+233,Cyprus,Western Europe,Cyprus,Europa Occidental,No
+234,Turkey,Western Europe,Turkey,Europa Occidental,No
+235,Estonia,"Central and East Europe, Russia etc.",Estonia,"Europa Central y del Este, Rusia",No
+236,Latvia,"Central and East Europe, Russia etc.",Latvia,"Europa Central y del Este, Rusia",No
+237,Lithuania,"Central and East Europe, Russia etc.",Lithuania,"Europa Central y del Este, Rusia",No
+238,Ukraine,"Central and East Europe, Russia etc.",Ukraine,"Europa Central y del Este, Rusia",No
+239,Belarus,"Central and East Europe, Russia etc.",Belarus,"Europa Central y del Este, Rusia",No
+240,Moldova,"Central and East Europe, Russia etc.",Moldova,"Europa Central y del Este, Rusia",No
+241,Croatia,Western Europe,Croatia,Europa Occidental,No
+242,Slovenia,Western Europe,Slovenia,Europa Occidental,No
+243,Bosnia and Herzegovina,Western Europe,Bosnia and Herzegovina,Europa Occidental,No
+244,North Macedonia,Western Europe,North Macedonia,Europa Occidental,No
+245,Czech Republic,"Central and East Europe, Russia etc.",Czech Republic,"Europa Central y del Este, Rusia",No
+246,Slovakia,"Central and East Europe, Russia etc.",Slovakia,"Europa Central y del Este, Rusia",No
+247,Montenegro,Western Europe,Montenegro,Europa Occidental,No
+248,Kosovo,Western Europe,Kosovo,Europa Occidental,No
+249,Faroe Islands (Denmark),Western Europe,Faroe Islands (Denmark),Europa Occidental,No
+301,Greenland (Denmark),North America,Greenland (Denmark),Norteamérica,No
+302,Canada,North America,Canadá,Norteamérica,No
+303,St.Pierre and Miquelon (France),North America,St.Pierre and Miquelon (France),Norteamérica,No
+304,United States of America,North America,Estados Unidos,Norteamérica,No
+305,Mexico,Middle and South America,México,Latinoamérica y Caribe,Sí
+306,Guatemala,Middle and South America,Guatemala,Latinoamérica y Caribe,No
+307,Honduras,Middle and South America,Honduras,Latinoamérica y Caribe,No
+308,Belize,Middle and South America,Belize,Latinoamérica y Caribe,No
+309,El Salvador,Middle and South America,El Salvador,Latinoamérica y Caribe,No
+310,Nicaragua,Middle and South America,Nicaragua,Latinoamérica y Caribe,No
+311,Costa Rica,Middle and South America,Costa Rica,Latinoamérica y Caribe,No
+312,Panama,Middle and South America,Panamá,Latinoamérica y Caribe,No
+314,Bermuda (UK),Middle and South America,Bermuda (UK),Latinoamérica y Caribe,No
+315,The Bahamas,Middle and South America,The Bahamas,Latinoamérica y Caribe,No
+316,Jamaica,Middle and South America,Jamaica,Latinoamérica y Caribe,No
+317,Turks and Caicos Islands (UK),Middle and South America,Turks and Caicos Islands (UK),Latinoamérica y Caribe,No
+319,Barbados,Middle and South America,Barbados,Latinoamérica y Caribe,No
+320,Trinidad and Tobago,Middle and South America,Trinidad and Tobago,Latinoamérica y Caribe,No
+321,Cuba,Middle and South America,Cuba,Latinoamérica y Caribe,No
+322,Haiti,Middle and South America,Haiti,Latinoamérica y Caribe,No
+323,Dominican Republic,Middle and South America,Dominican Republic,Latinoamérica y Caribe,No
+324,Puerto Rico (USA),Middle and South America,Puerto Rico (USA),Latinoamérica y Caribe,No
+325,US Virgin Islands,Middle and South America,US Virgin Islands,Latinoamérica y Caribe,No
+326,Netherlands Antilles,Middle and South America,Netherlands Antilles,Latinoamérica y Caribe,No
+327,French West Indies,Middle and South America,French West Indies,Latinoamérica y Caribe,No
+328,Cayman Islands (UK),Middle and South America,Cayman Islands (UK),Latinoamérica y Caribe,No
+329,Grenada,Middle and South America,Grenada,Latinoamérica y Caribe,No
+330,St.Lucia,Middle and South America,St.Lucia,Latinoamérica y Caribe,No
+331,Antigua and Barbuda,Middle and South America,Antigua and Barbuda,Latinoamérica y Caribe,No
+332,British Virgin Islands,Middle and South America,British Virgin Islands,Latinoamérica y Caribe,No
+333,Dominica,Middle and South America,Dominica,Latinoamérica y Caribe,No
+335,St.Christopher and Nevis,Middle and South America,St.Christopher and Nevis,Latinoamérica y Caribe,No
+336,St.Vincent,Middle and South America,St.Vincent,Latinoamérica y Caribe,No
+337,British Anguilla,Middle and South America,British Anguilla,Latinoamérica y Caribe,No
+401,Colombia,Middle and South America,Colombia,Latinoamérica y Caribe,No
+402,Venezuela,Middle and South America,Venezuela,Latinoamérica y Caribe,No
+403,Guyana,Middle and South America,Guyana,Latinoamérica y Caribe,No
+404,Suriname,Middle and South America,Suriname,Latinoamérica y Caribe,No
+405,French Guiana,Middle and South America,French Guiana,Latinoamérica y Caribe,No
+406,Ecuador,Middle and South America,Ecuador,Latinoamérica y Caribe,No
+407,Peru,Middle and South America,Perú,Latinoamérica y Caribe,No
+408,Bolivia,Middle and South America,Bolivia,Latinoamérica y Caribe,No
+409,Chile,Middle and South America,Chile,Latinoamérica y Caribe,No
+410,Brazil,Middle and South America,Brasil,Latinoamérica y Caribe,No
+411,Paraguay,Middle and South America,Paraguay,Latinoamérica y Caribe,No
+412,Uruguay,Middle and South America,Uruguay,Latinoamérica y Caribe,No
+413,Argentina,Middle and South America,Argentina,Latinoamérica y Caribe,No
+414,Falkland Islands and Dependencies (UK),Middle and South America,Falkland Islands and Dependencies (UK),Latinoamérica y Caribe,No
+501,Morocco,Africa,Morocco,África,No
+503,Algeria,Africa,Algeria,África,No
+504,Tunisia,Africa,Tunisia,África,No
+505,Libya,Africa,Libya,África,No
+506,Egypt,Africa,Egypt,África,No
+507,Sudan,Africa,Sudan,África,No
+508,West Sahara,Africa,West Sahara,África,No
+509,Mauritania,Africa,Mauritania,África,No
+510,Senegal,Africa,Senegal,África,No
+511,The Gambia,Africa,The Gambia,África,No
+512,Guinea-Bissau,Africa,Guinea-Bissau,África,No
+513,Guinea,Africa,Guinea,África,No
+514,Sierra Leone,Africa,Sierra Leone,África,No
+515,Liberia,Africa,Liberia,África,No
+516,Rep. of Cote d'Ivoire,Africa,Rep. of Cote d'Ivoire,África,No
+517,Ghana,Africa,Ghana,África,No
+518,Togo,Africa,Togo,África,No
+519,Benin,Africa,Benin,África,No
+520,Mali,Africa,Mali,África,No
+521,Burkina Faso,Africa,Burkina Faso,África,No
+522,Cape Verde,Africa,Cape Verde,África,No
+523,Canary Islands (Spain),Africa,Canary Islands (Spain),África,No
+524,Nigeria,Africa,Nigeria,África,No
+525,Niger,Africa,Niger,África,No
+526,Rwanda,Africa,Rwanda,África,No
+527,Cameroon,Africa,Cameroon,África,No
+528,Chad,Africa,Chad,África,No
+529,Central Africa,Africa,Central Africa,África,No
+530,Equatorial Guinea,Africa,Equatorial Guinea,África,No
+531,Gabon,Africa,Gabon,África,No
+532,Republic of Congo,Africa,Republic of Congo,África,No
+533,Democratic Republic of Congo,Africa,Democratic Republic of Congo,África,No
+534,Burundi,Africa,Burundi,África,No
+535,Angola,Africa,Angola,África,No
+536,Sao Tome and Principe,Africa,Sao Tome and Principe,África,No
+537,St. Helena Island and Dependencies (UK),Africa,St. Helena Island and Dependencies (UK),África,No
+538,Ethiopia,Africa,Ethiopia,África,No
+539,Djibouti,Africa,Djibouti,África,No
+540,Somalia,Africa,Somalia,África,No
+541,Kenya,Africa,Kenya,África,No
+542,Uganda,Africa,Uganda,África,No
+543,Tanzania,Africa,Tanzania,África,No
+544,Seychelles,Africa,Seychelles,África,No
+545,Mozambique,Africa,Mozambique,África,No
+546,Madagascar,Africa,Madagascar,África,No
+547,Mauritius,Africa,Mauritius,África,No
+548,Reunion (France),Africa,Reunion (France),África,No
+549,Zimbabwe,Africa,Zimbabwe,África,No
+550,Namibia,Africa,Namibia,África,No
+551,South Africa,Africa,Sudáfrica,África,No
+552,Lesotho,Africa,Lesotho,África,No
+553,Malawi,Africa,Malawi,África,No
+554,Zambia,Africa,Zambia,África,No
+555,Botswana,Africa,Botswana,África,No
+556,Eswatini,Africa,Eswatini,África,No
+558,Comoros,Africa,Comoros,África,No
+560,Republic of South Sudan,Africa,Republic of South Sudan,África,No
+601,Australia,Oceania,Australia,Oceanía,No
+602,Papua New Guinea,Oceania,Papua New Guinea,Oceanía,No
+605,Other Australian Territories,Oceania,Other Australian Territories,Oceanía,No
+606,New Zealand,Oceania,Nueva Zelanda,Oceanía,No
+607,Cook,Oceania,Cook,Oceanía,No
+608,Tokelau Islands (NZ),Oceania,Tokelau Islands (NZ),Oceanía,No
+609,Niue,Oceania,Niue,Oceanía,No
+610,Samoa,Oceania,Samoa,Oceanía,No
+611,Vanuatu,Oceania,Vanuatu,Oceanía,No
+612,Fiji,Oceania,Fiji,Oceanía,No
+613,Solomon Islands,Oceania,Solomon Islands,Oceanía,No
+614,Tonga,Oceania,Tonga,Oceanía,No
+615,Kiribati,Oceania,Kiribati,Oceanía,No
+616,Pitcairn (UK),Oceania,Pitcairn (UK),Oceanía,No
+617,Nauru,Oceania,Nauru,Oceanía,No
+618,New Caledonia (France),Oceania,New Caledonia (France),Oceanía,No
+619,French Polynesia,Oceania,French Polynesia,Oceanía,No
+620,Guam (USA),Oceania,Guam (USA),Oceanía,No
+621,American Samoa,Oceania,American Samoa,Oceanía,No
+624,Tuvalu,Oceania,Tuvalu,Oceanía,No
+625,Marshall,Oceania,Marshall,Oceanía,No
+626,Micronesia,Oceania,Micronesia,Oceanía,No
+627,Northern Mariana Islands (USA),Oceania,Northern Mariana Islands (USA),Oceanía,No
+628,Palau,Oceania,Palau,Oceanía,No
+702,Unknown,Special Area,Unknown,Área especial,No
